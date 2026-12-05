@@ -26,7 +26,7 @@ class ResumeBar extends StatelessWidget {
               'Resume',
               () {
                 launchUrl(
-                  Uri.base.resolve('assets/pdf/Resume_Vladyslav_Kramarenko.pdf'),
+                  Uri.base.resolve('/assets/assets/pdf/Resume_Vladyslav_Kramarenko.pdf'),
                   mode: LaunchMode.externalApplication,
                 );
               },
