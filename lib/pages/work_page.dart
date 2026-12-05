@@ -46,8 +46,8 @@ class _WorkPageState extends State<WorkPage> {
             text: 'PrivateJet.com', link: 'https://privatejet.com/', context: context),
         position: 'Machine Learning / AI Engineer',
         description: [
-          "Developed an LLM-integrated XGBoost-based ML model trained on 100k+ historical charter flight records to predict pricing, improving quote accuracy by ~20% and supporting faster sales turnaround.",
-          "Researched and evaluated 20 locally-hosted LLMs for sales automation use cases, benchmarking models against accuracy, speed, and infrastructure constraints.",
+          "Built an XGBoost pricing model on 100k+ charter flight records and integrated it into the AI sales agent, improving quote accuracy, speeding up sales turnaround, and increasing warm leads by 20%.",
+          "Evaluated 20 open-source LLMs (1B–14B parameters) on consumer hardware to identify viable local models for sales automation, delivering an executive technical report comparing output quality, inference speed (tokens/sec), resource usage, and generation traceability — recommended google/gemma-3 and deepseek-r1-0528-qwen3.",
         ],
         timeInterval: 'May 2025 - Sep 2025',
         skills: ['XGBoost', 'Python', 'FastAPI', 'LLM'],
@@ -59,8 +59,10 @@ class _WorkPageState extends State<WorkPage> {
             text: 'Edgur', link: 'https://edgur.com/', context: context),
         position: 'Full-stack Software Developer / AI Engineer',
         description: [
-          'Led backend refactor, reducing technical debt and cutting codebase size by 40%, and architected authentication, billing, and admin systems supporting 15% retention growth.',
-          'Led the integration of semantic search and an AI recommendation engine, resulting in +20% user engagement.',
+          'Architected AI discovery and playlist features, integrating Pinecone vector database to power semantic search, custom content recommendations, and topic-based AI playlist generation.',
+          'Deployed local Whisper speech-to-text inference to generate automated audio transcripts, reducing third-party API dependency and feeding searchable text into the vector pipeline.',
+          'Owned end-to-end user and platform systems across frontend and backend, implementing authentication, JWT/access token management, user profiles, billing, and admin dashboards.',
+          'Refactored legacy backend architecture, eliminating technical debt and cutting total codebase size by 40%',
         ],
         timeInterval: 'May 2024 - Sep 2024',
         skills: ['Django', 'PostgreSQL', 'React', 'Pinecone', 'LLM'],
@@ -97,7 +99,7 @@ class _WorkPageState extends State<WorkPage> {
         ]),
         position: 'Flutter Developer',
         description: [
-          'Led a team of three Flutter developers, creating an integration test infrastructure and developing a fitness app with over 800,000 global users, improving cross-platform reliability by 15%.',
+          'Led three developers building integration test infrastructure and developing a fitness app with over 800,000 global users, improving reliability by 15% and cutting onboarding from 1 week to 2 days. Delivered multiple user-facing features according to Figma design.',
         ],
         timeInterval: 'Jun 2021 - Nov 2021',
         skills: ['Flutter'],

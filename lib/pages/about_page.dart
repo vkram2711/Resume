@@ -102,9 +102,9 @@ class _SkillsSection extends StatelessWidget {
   const _SkillsSection({this.fontSize = 16});
 
   static const _categories = [
-    {'label': 'Backend', 'skills': 'Python, Django/FastAPI, Go'},
-    {'label': 'Frontend', 'skills': 'React, TypeScript'},
-    {'label': 'Cloud/Infra', 'skills': 'PostgreSQL, MySQL, Firebase, MongoDB, Docker, AWS/GCP'},
+    {'label': 'Backend', 'skills': 'Python, Django/FastAPI, Go, Node.js'},
+    {'label': 'Frontend', 'skills': 'React, TypeScript, Flutter'},
+    {'label': 'Cloud/Infra', 'skills': 'Pinecone, Whisper, ChromaDB, PostgreSQL, MySQL, Firebase, MongoDB, Docker, AWS/GCP'},
     {'label': 'AI/ML', 'skills': 'PyTorch, TensorFlow, XGBoost, NLP, RAG, LangChain'},
   ];
 
@@ -151,17 +151,17 @@ class _EducationBlock extends StatelessWidget {
                 style: primaryTextStyle(context, fontSize: fontSize)),
           ]),
         ),
-        const SizedBox(height: 4),
-        RichText(
-          text: TextSpan(children: [
-            TextSpan(
-                text: 'Awards: ',
-                style: accentTextStyle(context, fontSize: fontSize)),
-            TextSpan(
-                text: 'Dev Challenge XII — 1st place (2000+ participants); INTARG 2020 Gold medal',
-                style: primaryTextStyle(context, fontSize: fontSize)),
-          ]),
-        ),
+        //const SizedBox(height: 4),
+        //RichText(
+        //  text: TextSpan(children: [
+        //    TextSpan(
+        //        text: 'Awards: ',
+        //        style: accentTextStyle(context, fontSize: fontSize)),
+        //    TextSpan(
+        //        text: 'Dev Challenge XII — 1st place (2000+ participants); INTARG 2020 Gold medal',
+        //        style: primaryTextStyle(context, fontSize: fontSize)),
+        //  ]),
+        //),
       ],
     );
   }
