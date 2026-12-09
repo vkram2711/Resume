@@ -25,7 +25,7 @@ the sales team focus on warm, interested prospects.
 - Date and seasonality
 - Historical demand signals
 
-**Result:** ~20% improvement in quote accuracy, faster sales turnaround.
+**Result:** ~20% improvement in warm leads, faster sales turnaround.
 
 ![Internals](assets/images/Jet/estimate.png)
 
