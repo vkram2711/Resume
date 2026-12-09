@@ -7,7 +7,7 @@
 
 ---
 
-![flatviewnews_screenshot.png](../images/Flatviewnews/flatviewnews_screenshot.png)
+![flatviewnews_screenshot.png](assets/images/Flatviewnews/flatviewnews_screenshot.png)
 
 ---
 
