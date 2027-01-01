@@ -1,7 +1,20 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_markdown/flutter_markdown.dart';
+import 'package:resume/routing/app_routes.dart';
+import 'package:resume/routing/project_catalog.dart';
 import 'package:url_launcher/url_launcher.dart';
+
+BoxDecoration projectDetailsDecoration(BuildContext context) {
+  return BoxDecoration(
+    border: Border.all(
+      color: Theme.of(context).splashColor,
+      width: 2.0,
+    ),
+    borderRadius: BorderRadius.circular(8.0),
+    color: Colors.black,
+  );
+}
 
 class ProjectDetailsPage extends StatefulWidget {
   final String project;
@@ -26,7 +39,7 @@ class _ProjectDetailScreenState extends State<ProjectDetailsPage> {
 
   Future<void> _loadMarkdown() async {
     final String markdownFileName =
-        'assets/markdown/${widget.project.toLowerCase().replaceAll(' ', '_')}.md';
+        'assets/markdown/${ProjectCatalog.slugForTitle(widget.project)}.md';
     try {
       final String data = await rootBundle.loadString(markdownFileName);
       setState(() {
@@ -238,7 +251,7 @@ class _ProjectDetailScreenState extends State<ProjectDetailsPage> {
                         children: [
                           IconButton(
                             icon: Icon(Icons.arrow_back, color: accentColor),
-                            onPressed: () => Navigator.pop(context),
+                            onPressed: () => leaveProjectPage(context),
                           ),
                           const SizedBox(width: 8),
                           Expanded(

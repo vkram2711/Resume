@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:resume/models/job_model.dart';
-import 'package:resume/pages/project_details_page.dart';
+import 'package:resume/routing/project_catalog.dart';
 import 'package:resume/widgets/company_logo.dart';
 import 'package:resume/widgets/inherited/resume_inherited.dart';
 import 'package:resume/widgets/text/primary_text.dart';
@@ -14,28 +14,8 @@ class WorkCard extends StatelessWidget {
   const WorkCard(this.jobModel, {Key? key}) : super(key: key);
 
   void _openDetailsPage(BuildContext context) {
-    Navigator.of(context).push(PageRouteBuilder(
-      transitionDuration: Duration(milliseconds: 600),
-      pageBuilder: (context, animation, secondaryAnimation) {
-        return ProjectDetailsPage(
-          project: jobModel.titleShort,
-          decoration: BoxDecoration(
-            border: Border.all(
-              color: Theme.of(context).splashColor,
-              width: 2.0,
-            ),
-            borderRadius: BorderRadius.circular(8.0),
-            color: Colors.black,
-          ),
-        );
-      },
-      transitionsBuilder: (context, animation, secondaryAnimation, child) {
-        return FadeTransition(
-          opacity: animation,
-          child: child,
-        );
-      },
-    ));
+    final slug = ProjectCatalog.slugForTitle(jobModel.titleShort);
+    Navigator.of(context).pushNamed('/projects/$slug');
   }
 
   @override

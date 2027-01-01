@@ -1,7 +1,10 @@
 import 'package:flutter/material.dart';
-import 'app_body.dart';
+import 'package:resume/routing/app_routes.dart';
+import 'routing/configure_url_stub.dart'
+    if (dart.library.html) 'routing/configure_url_web.dart';
 
 void main() {
+  configureUrlStrategy();
   runApp(const MyApp());
 }
 
@@ -11,11 +14,8 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      initialRoute: '/',
-      routes: {
-        '/': (context) => const AppBody(false),
-        '/u': (context) => const AppBody(true),
-      },
+      onGenerateRoute: generateAppRoute,
+      onGenerateInitialRoutes: generateInitialRoutes,
       title: 'Vladyslav Kramarenko',
       theme: ThemeData(
         fontFamily: 'ProximaNova',
